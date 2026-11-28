@@ -2,7 +2,7 @@ import { Link } from "react-router";
 
 const Navbar = () => {
   return (
-    <div className="bg-black text-white flex items-center justify-between px-8 py-4">
+    <div className="bg-black text-white flex items-center justify-between px-8 ">
       <div className="flex items-center gap-3">
       <img src="/ZivyaLogo.png" alt="Logo" className="h-12 w-auto object-contain" />
       <h1 className="text-3xl font-bold">ZIVYA</h1>

@@ -50,11 +50,11 @@
 
 const Home = () => {
   return (
-    <section className="relative w-full min-h-[calc(100vh-64px)] bg-white px-6 md:px-12 lg:px-16 py-10 overflow-hidden">
+    // <section className="relative w-full min-h-[calc(100vh-64px)] bg-white px-6 md:px-12 lg:px-16 py-10 overflow-hidden mt-0">
 
-      <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-[1fr_1.1fr_0.8fr] gap-10 items-center">
+      <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-[1fr_1.1fr_0.8fr] gap-15 items-center">
         {/* LEFT SECTION */}
-        <div className="flex flex-col items-start justify-center">
+        <div className="flex flex-col items-start justify-center mb-15">
           <span className="text-[#6241AD] font-['Poppins'] text-sm tracking-[4px] uppercase mb-5">
             Welcome to ZIVYA
           </span>
@@ -76,7 +76,7 @@ const Home = () => {
             place.
           </p>
 
-          <button className="mt-7 bg-[#6241AD] text-white px-8 py-3 rounded-full font-['Poppins'] hover:bg-[#3B0764] hover:scale-105 transition duration-300 shadow-lg">
+          <button className="mt-7 bg-[#D46A91] text-white px-8 py-3 rounded-full font-['Poppins'] hover:bg-[#9B466B] hover:scale-105 transition duration-300 shadow-lg">
             Shop Now →
           </button>
 
@@ -91,22 +91,17 @@ const Home = () => {
         </div>
 
         {/* CENTER SECTION */}
-        <div className="relative flex justify-center items-center">
+        <div className="relative flex flex-col items-start justify-center ">
           <img
-            className="relative z-10 w-64 md:w-80 lg:w-full max-w-[380px] h-[380px] md:h-[480px] object-cover rounded-t-full shadow-2xl"
+            className="w-64 md:w-80 lg:w-full max-w-[380px] h-[380px] md:h-[480px] object-cover rounded-t-full shadow-2xl"
             src="/a1.jpeg"
             alt="ZIVYA fashion collection"
           />
 
-          {/* Floating Label */}
-          <div className="absolute z-20 bottom-8 -left-2 md:-left-8 bg-white px-5 py-3 rounded-2xl shadow-xl">
-            <p className="text-xs text-gray-500 font-['Poppins']">
-              Style that speaks
-            </p>
-            <p className="text-[#6241AD] font-bold font-['Playfair_Display'] text-lg">
-              Be Uniquely You.
-            </p>
-          </div>
+           <div className="h-20 w-60 mt-10">
+            <img src="https://static.vecteezy.com/system/resources/thumbnails/034/043/983/small/a-little-girl-wearing-a-white-dress-and-glasses-depicts-the-figure-of-a-rich-woman-holding-a-luxury-brand-shopping-bag-ai-generative-photo.jpg"></img>
+           </div>
+      
         </div>
 
 
@@ -140,7 +135,7 @@ const Home = () => {
         </div>
       </div>
 
-    </section>
+    // </section>
   );
 };
 
