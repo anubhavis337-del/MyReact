@@ -50,9 +50,9 @@
 
 const Home = () => {
   return (
-    // <section className="relative w-full min-h-[calc(100vh-64px)] bg-white px-6 md:px-12 lg:px-16 py-10 overflow-hidden mt-0">
+    <section className="relative w-full min-h-[calc(100vh-64px)] bg-[#FFF5F7] px-6 md:px-12 lg:px-16 py-10 overflow-hidden mt-0">
 
-      <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-[1fr_1.1fr_0.8fr] gap-15 items-center">
+      <div className=" max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-[1fr_1.1fr_0.8fr] gap-15 items-center">
         {/* LEFT SECTION */}
         <div className="flex flex-col items-start justify-center mb-15">
           <span className="text-[#6241AD] font-['Poppins'] text-sm tracking-[4px] uppercase mb-5">
@@ -135,7 +135,7 @@ const Home = () => {
         </div>
       </div>
 
-    // </section>
+     </section>
   );
 };
 
