@@ -63,7 +63,7 @@ const About = () => {
 
         <p className="text-lg text-[#80566A] font-['Poppins'] leading-8 mb-5">
           ZIVYA was created with a simple belief: style is more than what you
-          wear; it's how you express yourself.
+          wear; it's how you express yourself.                                    
         </p>
 
         <p className="text-base text-[#80566A] font-['Poppins'] leading-8 mb-5">
