@@ -53,7 +53,7 @@ const About = () => {
       </section>
 
       <div className="text-center max-w-4xl mx-auto py-16 px-6">
-        <h1 className="text-4xl md:text-5xl font-['Playfair_Display'] font-bold text-[#56304F] mb-4 ">
+        <h1 className="text-4xl md:text-5xl font-['Playfair_Display'] font-bold text-pink-900 mb-4 ">
           Our Brand Story
         </h1>
 
@@ -78,7 +78,7 @@ const About = () => {
           unique in her own way.
         </p>
 
-        <h3 className="text-xl md:text-2xl font-['Playfair_Display'] italic font-semibold text-[#B76E8A]">
+        <h3 className="text-xl md:text-2xl font-['Playfair_Display'] italic font-semibold text-pink-950">
           Your Style. Your Rules. Your ZIVYA.
         </h3>
       </div>
