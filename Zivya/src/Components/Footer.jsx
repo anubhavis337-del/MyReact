@@ -11,7 +11,7 @@ const Footer = () => {
 
           {/* Brand */}
           <div>
-            <h2 className="text-3xl font-bold font-['Playfair_Display'] tracking-wider">
+            <h2 className="text-4xl font-['Playfair_Display'] tracking-wider">
               ZIVYA<span className="text-[#C4B5FD]">.</span>
             </h2>
 

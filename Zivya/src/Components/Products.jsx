@@ -23,10 +23,12 @@ const Products = () => {
   }, []);
 
   return (
-    <div className="bg-[#E8F0E6] min-h-screen p-8">
+    <div className=" bg-[#FFF1F3] min-h-screen p-8">
       <div className="w-full-[600px]  bg-[url('https://img.magnific.com/free-photo/stylish-asian-senior-woman-going-shopping-wearing-trendy-clothes-sunglasses-holding-store-bags-w_1258-158236.jpg?semt=ais_hybrid&w=1920&q=100')] bg-cover bg-center bg-no-repeat">
         <div className=" ml-150 text-black py-15 flex flex-col justify-center items-center ">
-          <h1 className="text-xs font-bold text-pink-900">NEW COLLECTION</h1>
+          <h1 className="text-xs font-bold text-pink-bg-pink-900">
+            NEW COLLECTION
+          </h1>
           <h1 className="text-6xl md:text-6xl font-['Playfair_Display'] font-bold  mb-2">
             Discover Your Style
           </h1>
@@ -38,16 +40,27 @@ const Products = () => {
           </button>
         </div>
       </div>
- 
- <div className="flex display:flex mt-10 gap-5">
-  <button className="h-10 w-40 bg-pink-950">All products</button>
-  <button>Men's Wear</button>
-  <button>Women's Wear</button>
-  <button>Beauty</button>
-  <button>Accessories</button>
-  <button>Electronics</button>
- </div>
 
+      <div className="flex display:flex mt-10 gap-5">
+        <button className=" h-10 w-40 bg-white border-2 border-pink-200 rounded-2xl text-black  hover:text-white hover:bg-pink-950">
+          All products
+        </button>
+        <button className="h-10 w-40 bg-white border-2 border-pink-200 rounded-2xl  text-black  hover:text-white hover:bg-pink-950">
+          Men's Wear
+        </button>
+        <button className="h-10 w-40 bg-white border-2 border-pink-200 rounded-2xl  text-black  hover:text-white hover:bg-pink-950">
+          Women's Wear
+        </button>
+        <button className="h-10 w-40 bg-white border-2 border-pink-200 rounded-2xl  text-black  hover:text-white hover:bg-pink-950">
+          Beauty
+        </button>
+        <button className="h-10 w-40 bg-white border-2 border-pink-200 rounded-2xl  text-black  hover:text-white hover:bg-pink-950">
+          Accessories
+        </button>
+        <button className="h-10 w-40 bg-white border-2 border-pink-200 rounded-2xl  text-black  hover:text-white hover:bg-pink-950">
+          Electronics
+        </button>
+      </div>
 
       <div>
         {loading ? (
