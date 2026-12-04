@@ -25,7 +25,7 @@ const Products = () => {
   return (
     <div className=" bg-[#FFF1F3] min-h-screen p-8">
       <div className="w-full-[600px]  bg-[url('https://img.magnific.com/free-photo/stylish-asian-senior-woman-going-shopping-wearing-trendy-clothes-sunglasses-holding-store-bags-w_1258-158236.jpg?semt=ais_hybrid&w=1920&q=100')] bg-cover bg-center bg-no-repeat">
-        <div className=" ml-150 text-black py-15 flex flex-col justify-center items-center ">
+        <div className=" ml-150 text-black py-16 flex flex-col justify-center items-center ">
           <h1 className="text-xs font-bold text-pink-bg-pink-900">
             NEW COLLECTION
           </h1>
