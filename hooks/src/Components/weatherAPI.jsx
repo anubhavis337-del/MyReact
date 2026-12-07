@@ -17,10 +17,12 @@ const WeatherAPI = () => {
       fetchWeatherData(city);
     }
     }, []);
+    
 
   function handleSubmit(e) {
     e.preventDefault();
     // fetchWeatherData(city);
+console.log(fetchWeatherData)
 
   }
 

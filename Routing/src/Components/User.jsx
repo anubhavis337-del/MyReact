@@ -12,7 +12,10 @@ const User =()=>{
   { id: 10, name: "Simran" }
 ];
     return(
-        <div>User</div>
+        <div>
+            User
+            
+        </div>
     )
 }
 

@@ -9,6 +9,7 @@ import College from "./Components/College";
 import Students from "./Components/Students";
 import Library from "./Components/Library";
 import Department from "./Components/Department";
+import Error from "./Components/Error";
 
 function App() {
   return (
@@ -18,6 +19,9 @@ function App() {
         <Route path="/" element={<Home />} />
         <Route path="/about" element={<About />} />
         <Route path="/contact" element={<Contact />} />
+        <Route path="*" element={<Error />} />
+        <Route path="/user" element={<User />} />
+        <Route path="/user/:id" element={<User />} />
         
         <Route path="/college" element={<College />}>
           <Route path="students" element={<Students />} />
