@@ -3,26 +3,27 @@ import { useState, useEffect } from "react";
 
 const WeatherAPI = () => {
   const [city, setCity] = useState("");
+  const [weather, setWeather] = useState([]);
 
   async function fetchWeatherData(city) {
     let apiKey = import.meta.env.VITE_API_KEY;
     let apiUrl = `https://api.openweathermap.org/data/2.5/weather?q=${city}&appid=${apiKey}`;  
     const response = await fetch(apiUrl);
     const data = await response.json();
-    console.log(data);
+    setWeather(data);
+    // console.log(weather)
   }
 
   useEffect(() => {
     if (city.trim() !== "") {
       fetchWeatherData(city);
     }
-    }, []);
+    },);
     
 
   function handleSubmit(e) {
     e.preventDefault();
     // fetchWeatherData(city);
-console.log(fetchWeatherData)
 
   }
 
@@ -58,6 +59,7 @@ console.log(fetchWeatherData)
 
           <button
             type="submit"
+            onClick={handleSubmit}
             className="w-full bg-slate-900 hover:bg-slate-800 text-white font-semibold py-4 rounded-xl shadow-lg transition duration-200 hover:-translate-y-0.5"
           >
             Search Weather
@@ -70,13 +72,20 @@ console.log(fetchWeatherData)
 
           <div className="text-4xl mb-3">☁️</div>
 
-          <h2 className="text-white text-xl font-semibold">
-            Weather Details
-          </h2>
+       {weather?.main && (
+       <div>
+        <h1>{weather.name}</h1>
+        <h1>{weather.main.temp}°C</h1>
+        <h2>{weather.main.feels_like}°C</h2>
+        <h2>{weather.main.humidity}%</h2>
+        <h3>{weather.weather[0].description}</h3>
+       
+        <h1>{weather.wind.speed} m/s</h1>
 
-          <p className="text-blue-100 text-sm mt-2">
-            Search for a city to see its weather
-          </p>
+        </div>)}
+        
+
+
 
         </div>
 
