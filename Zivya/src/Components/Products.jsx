@@ -1,27 +1,23 @@
 import React, { useEffect, useState } from "react";
+import {Link} from "react-router";
 
 const Products = () => {
   const [products, setProducts] = useState([]);
-  const [loading, setLoading] = useState(true);
 
-  useEffect(() => {
-    const fetchProducts = async () => {
-      try {
-        const response = await fetch("https://fakestoreapi.com/products");
+  const url=`https://fakestoreapi.com/products`
 
-        const data = await response.json();
+async function fetchData() {
+      const response = await fetch(url)
+      const data=await  response.json()
+      console.log(data)
+        setProducts(data)
+    }
+  
+     useEffect(() =>{
+  fetchData()
+    },[])
 
-        setProducts(data);
-      } catch (error) {
-        console.log(error);
-      } finally {
-        setLoading(false);
-      }
-    };
-
-    fetchProducts();
-  }, []);
-
+  
   return (
     <div className=" bg-[#FFF1F3] min-h-screen p-8">
       <div className="w-full-[600px]  bg-[url('https://img.magnific.com/free-photo/stylish-asian-senior-woman-going-shopping-wearing-trendy-clothes-sunglasses-holding-store-bags-w_1258-158236.jpg?semt=ais_hybrid&w=1920&q=100')] bg-cover bg-center bg-no-repeat">
@@ -63,29 +59,31 @@ const Products = () => {
       </div>
 
       <div>
-        {loading ? (
-          <p className="text-center mt-10">Loading products...</p>
-        ) : (
+    
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 mt-10">
             {products.map((item) => (
+              <Link to={`/products/${item.id}`}>
+                
               <div key={item.id} className="bg-white rounded-2xl p-4 shadow-md">
+               
                 <img
                   src={item.image}
                   alt={item.title}
-                  className="w-full h-52 object-cover rounded-xl"
+                  className="w-full h-60 object-cover rounded-xl"
                 />
 
-                <h2 className="font-semibold text-black mt-4">{item.title}</h2>
+                <h2 className="font-semibold text-black mt-5">{item.title}</h2>
 
                 <p className="text-gray-600 mt-2">₹{item.price}</p>
 
-                <button className="bg-[#713B50] text-white w-full py-2 rounded-full mt-4 hover:bg-[#F8B8C7]">
+                <button className="bg-[#713B50] text-white w-full py-2 rounded-full mt-4 hover:bg-[#F8B8C7] ">
                   Add to Cart
                 </button>
               </div>
+          </Link>
             ))}
           </div>
-        )}
+        
       </div>
     </div>
   );
