@@ -31,9 +31,9 @@ function App() {
     }
     {/* <Counter/> */}
     {/* <Card/> */}
-    {/* <Todo/> */}
+    <Todo/>
     {/* <Effects/> */}
-    <WeatherAPI />
+    {/* <WeatherAPI /> */}
     </div>
   );
 
