@@ -1,9 +1,11 @@
 import React, { useState } from "react";
 import { useParams } from "react-router";
 import Products from "./Products";
+import { addTransitionType } from "react";
 
 const ProductDetails = () => {
   const [product, setProduct] = useState();
+  const [cart,setCart]=useState([])
 
   const { id } = useParams();
 
@@ -13,9 +15,18 @@ const ProductDetails = () => {
     const response = await fetch(url);
     const data = await response.json();
     setProduct(data);
+    // console.log(data[7])
   }
 
   fetchDetails();
+
+  function addTocart(){
+   const addTocart=(product)=>{
+    setCart([...cart,product])
+    console.log("function called")
+   }
+    
+  }
 
   return (
     <div className="min-h-screen bg-[#fff1f4] py-14 px-5">
@@ -74,7 +85,8 @@ const ProductDetails = () => {
             {/* Buttons */}
             <div className="flex flex-wrap gap-4 mt-5">
 
-              <button className="bg-[#c04d73] text-white px-8 py-3 rounded-xl font-semibold shadow-md shadow-pink-200 hover:bg-[#a83c61] hover:-translate-y-1 transition duration-300">
+              <button className="bg-[#c04d73] text-white px-8 py-3 rounded-xl font-semibold shadow-md shadow-pink-200 hover:bg-[#a83c61] hover:-translate-y-1 transition duration-300"
+              onClick={()=>{addTocart}}>
                 Add to Cart
               </button>
 

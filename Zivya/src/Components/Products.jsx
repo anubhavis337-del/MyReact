@@ -3,14 +3,14 @@ import {Link} from "react-router";
 
 const Products = () => {
   const [products, setProducts] = useState([]);
-  const [cart, setCart] = useState([]);
+  // const [cart, setCart] = useState([]);
 
   const url=`https://fakestoreapi.com/products`
 
 async function fetchData() {
       const response = await fetch(url)
       const data=await  response.json()
-      console.log(data)
+      // console.log(data)
         setProducts(data)
     }
   
@@ -18,9 +18,9 @@ async function fetchData() {
   fetchData()
     },[])
 
-function addTocart(){
+// function addTocart(){
   
-}
+// }
   
   return (
     <div className=" bg-[#FFF1F3] min-h-screen p-8">
