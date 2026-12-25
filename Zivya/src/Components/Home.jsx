@@ -1,141 +1,181 @@
-// // https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxmtLRzOPwKpFpVpuOyzk2RkV87sOx59JBwg&s
-// const Home = () => {
-//   return (
-//     <div className="bg-[#E9D9FF] width-full h-[calc(100vh-64px)] flex gap-30 space-x-20 justify-center items-center ">
-//       {/* div-------1 */}
-//       <div className="flex flex-col justify-center items-start gap-1 ml-5">
-//         <h1 className="text-6xl font-bold font-['Playfair_Display']">
-//           Discover{" "}
-//         </h1>
-//         <h1 className="text-7xl font-bold font-['Playfair_Display']">
-//           Your Style.
-//         </h1>
-//         <p className=" font-['Poppins'] text-2xl ">
-//           Everyday Finds,<br></br> Extraordinary Style.
-//         </p>
-
-//         <button className="mt-5 bg-[#6241ad] text-white py-2 px-4 rounded-4xl hover:bg-[#7C3AED]">
-//           Shop Now
-//         </button>
-//         <img
-//           className="mt-4 rounded-t-full"
-//           src="/makeup.jpg"
-//           alt="Makeup"
-//         ></img>
-//       </div>
-//       {/* div--------------2 */}
-//       <div className="">
-//         <img className=" rounded-t-full h-100 w-80" src="bossy.jpeg" alt="Crop"></img>
-//       </div>
-//       {/* div------------3 */}
-//       <div className="flex flex-col justify-center items-start gap-1 mt-52 ">
-//         <img className=" rounded-full h-80" src="mens.jpeg" alt="Mens"></img>
-//         <p className="font-['Poppins'] text-gray-950">
-//           Explore a wide range of
-//           <br></br>fashion, accessories,
-//           <br></br> elecrtronics and more--
-//           <br></br> all in on plcace
-//         </p>
-
-//         <img
-//           className=" rounded-4xl h-40 w-60"
-//           src="/ZProduct.jpeg"
-//           alt="Accessories"
-//         ></img>
-//       </div>
-//     </div>
-//   );
-// };
-// export default Home;
+import React from "react";
+import { Link } from "react-router";
 
 const Home = () => {
   return (
-    <section className="relative w-full min-h-[calc(100vh-64px)] bg-[#FFF5F7] px-6 md:px-12 lg:px-16 py-10 overflow-hidden mt-0">
+    <main className="bg-[#F8F7FA] min-h-screen overflow-hidden">
 
-      <div className=" max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-[1fr_1.1fr_0.8fr] gap-15 items-center">
-        {/* LEFT SECTION */}
-        <div className="flex flex-col items-start justify-center mb-15">
-          <span className="text-[#6241AD] font-['Poppins'] text-sm tracking-[4px] uppercase mb-5">
-            Welcome to ZIVYA
-          </span>
+      <section className="max-w-[1450px] mx-auto px-6 md:px-12 py-10 lg:py-14">
 
-          <h1 className="text-5xl md:text-6xl xl:text-7xl font-bold font-['Playfair_Display'] text-[#302044] leading-tight">
-            Discover
-            <br />
-            Your Style.
-          </h1>
-
-          <p className="font-['Poppins'] text-lg md:text-xl text-[#51445F] mt-5 leading-relaxed">
-            Everyday Finds,
-            <br />
-            Extraordinary Style.
+        {/* TOP LABEL */}
+        <div className="flex justify-between items-center mb-10">
+          <p className="text-xs tracking-[5px] text-[#8873A8] font-semibold">
+            Z I V Y A
           </p>
-
-          <p className="font-['Poppins'] text-sm text-[#665875] mt-4 max-w-xs leading-7">
-            Explore fashion, accessories and everyday essentials — all in one
-            place.
+          <p className="hidden md:block text-[10px] tracking-[3px] text-[#716A78]">
+            STYLE • BEAUTY • LIFESTYLE
           </p>
+        </div>
 
-          <button className="mt-7 bg-[#D46A91] text-white px-8 py-3 rounded-full font-['Poppins'] hover:bg-[#9B466B] hover:scale-105 transition duration-300 shadow-lg">
-            Shop Now →
-          </button>
+        {/* HERO */}
+        <div className="grid grid-cols-1 lg:grid-cols-[0.85fr_1.15fr] gap-10 lg:gap-16 items-center">
 
-          {/* Small Image */}
-          <div className="mt-10 w-52 md:w-60">
+          {/* LEFT CONTENT */}
+          <div className="py-8 lg:py-12">
+
+            <p className="text-xs tracking-[4px] text-[#927BAE] mb-7">
+              THE ART OF EVERYDAY STYLE
+            </p>
+
+            <h1 className="font-['Playfair_Display'] text-6xl md:text-7xl xl:text-[96px] leading-[0.96] text-[#25222A]">
+              Define
+              <br />
+              Your
+              <br />
+              <span className="italic text-[#9782B5]">
+                Style.
+              </span>
+            </h1>
+
+            <p className="font-['Poppins'] text-sm text-[#77717D] leading-8 max-w-sm mt-7">
+              Discover a world of fashion, beauty and
+              little details that make a big difference.
+              Make every day your style statement.
+            </p>
+
+            <Link
+              to="/products"
+              className="inline-flex mt-9 bg-[#25222A] text-white px-9 py-4 text-xs tracking-[2px] hover:bg-[#927BAE] transition duration-300"
+            >
+              SHOP NOW <span className="ml-4">↗</span>
+            </Link>
+
+            <div className="mt-14 flex items-center gap-4">
+              <div className="w-12 h-px bg-[#9782B5]"></div>
+              <p className="text-[10px] tracking-[3px] text-[#77717D]">
+                FIND WHAT DEFINES YOU
+              </p>
+            </div>
+
+          </div>
+
+          {/* RIGHT COLLAGE */}
+          <div className="relative h-[540px] md:h-[660px]">
+
+            {/* MAIN IMAGE */}
             <img
-              className="w-full h-48 object-cover rounded-t-full shadow-xl"
-              src="/f3.jpeg"
-              alt="Makeup collection"
+              src="/a1.jpeg"
+              alt="Fashion collection"
+              className="absolute top-0 right-0 w-[67%] h-[75%] object-cover shadow-lg"
             />
+
+            {/* SECOND IMAGE */}
+            <img
+              src="/f1.jpeg"
+              alt="Fashion inspiration"
+              className="absolute bottom-0 left-0 w-[48%] h-[48%] object-cover border-[8px] border-[#F8F7FA] shadow-lg"
+            />
+
+            {/* THIRD IMAGE */}
+            <img
+              src="/f2.jpeg"
+              alt="Accessories"
+              className="absolute bottom-[4%] right-0 w-[37%] h-[29%] object-cover border-[6px] border-[#F8F7FA] shadow-lg"
+            />
+
+            {/* FLOATING IMAGE */}
+            <img
+              src="/f3.jpeg"
+              alt="Beauty collection"
+              className="absolute top-[42%] left-[34%] w-[25%] h-[22%] object-cover border-[6px] border-[#F8F7FA] shadow-xl"
+            />
+
+            {/* FLOATING TEXT */}
+            <div className="absolute top-[7%] left-0 bg-[#EAE3F1] px-5 py-4 shadow-md">
+              <p className="text-[9px] tracking-[3px] text-[#655776]">
+                THE STYLE EDIT
+              </p>
+              <p className="font-['Playfair_Display'] italic text-xl text-[#302B36]">
+                Be Different.
+              </p>
+            </div>
+
+            <span className="absolute bottom-[2%] right-[3%] text-4xl text-[#9782B5]">
+              ✳
+            </span>
+
           </div>
         </div>
 
-        {/* CENTER SECTION */}
-        <div className="relative flex flex-col items-start justify-center ">
-          <img
-            className="w-64 md:w-80 lg:w-full max-w-[380px] h-[380px] md:h-[480px] object-cover rounded-t-full shadow-2xl"
-            src="/a1.jpeg"
-            alt="ZIVYA fashion collection"
-          />
-
-           <div className="h-20 w-60 mt-10">
-            <img src="https://static.vecteezy.com/system/resources/thumbnails/034/043/983/small/a-little-girl-wearing-a-white-dress-and-glasses-depicts-the-figure-of-a-rich-woman-holding-a-luxury-brand-shopping-bag-ai-generative-photo.jpg"></img>
-           </div>
-      
-        </div>
-
-
-        {/* RIGHT SECTION */}
-        <div className="flex flex-col items-center lg:items-start gap-6 lg:mt-32">
-          <img
-            className="w-64 h-70 object-cover rounded-full shadow-xl"
-            src="/f1.jpeg"
-            alt="Fashion collection"
-          />
-
-          <p className="font-['Poppins'] text-sm md:text-base text-[#51445F] leading-7 text-center lg:text-left">
-            Fashion, beauty, accessories
-            <br />
-            and everyday essentials.
-            <br />
-            Everything you love,
-            <br />
-            all in one place.
+        {/* BRAND LINE */}
+        <div className="mt-16 border-y border-[#E5DFEA] py-7 flex flex-wrap justify-between items-center gap-4">
+          <p className="text-[10px] tracking-[2px] text-[#655B6E]">
+            ✳ OWN YOUR STYLE
           </p>
-
-          <img
-            className="w-70 h-50 object-cover rounded-3xl shadow-xl"
-            src="/f2.jpeg"
-            alt="ZIVYA accessories"
-          />
-
-          <span className="text-[#6241AD] text-xs tracking-[3px] font-semibold">
-            EXPLORE YOUR WORLD
-          </span>
+          <p className="text-[10px] tracking-[2px] text-[#655B6E]">
+            ✳ EVERYDAY ELEGANCE
+          </p>
+          <p className="text-[10px] tracking-[2px] text-[#655B6E]">
+            ✳ MADE FOR YOUR MOMENTS
+          </p>
         </div>
-      </div>
 
-     </section>
+        {/* BOTTOM EDITORIAL */}
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-center py-16">
+
+          <div>
+            <p className="text-xs tracking-[4px] text-[#9782B5] mb-4">
+              MORE THAN JUST FASHION
+            </p>
+
+            <h2 className="font-['Playfair_Display'] text-4xl md:text-5xl text-[#29252E] leading-tight">
+              Your style is
+              <br />
+              <span className="italic text-[#9782B5]">
+                your identity.
+              </span>
+            </h2>
+          </div>
+
+          <div className="flex md:justify-end items-center gap-5">
+            <img
+              src="/f3.jpeg"
+              alt="Beauty and lifestyle"
+              className="w-28 h-36 object-cover"
+            />
+
+            <p className="max-w-xs text-sm leading-7 text-[#77717D]">
+              From everyday essentials to statement
+              pieces, find little things that make
+              you feel a little more YOU.
+            </p>
+          </div>
+
+        </div>
+
+      </section>
+
+      {/* FOOTER BANNER */}
+      <section className="bg-[#25222A] px-6 py-16 md:py-20 text-center">
+
+        <p className="text-[10px] tracking-[5px] text-[#C7B5DF] mb-5">
+          THIS IS YOUR STYLE STORY
+        </p>
+
+        <h2 className="font-['Playfair_Display'] text-4xl md:text-6xl text-white">
+          Wear Your <span className="italic text-[#C7B5DF]">Confidence.</span>
+        </h2>
+
+        <Link
+          to="/products"
+          className="inline-block mt-8 bg-[#EAE3F1] text-[#25222A] px-9 py-4 text-xs tracking-[2px] hover:bg-white transition"
+        >
+          EXPLORE NOW ↗
+        </Link>
+
+      </section>
+
+    </main>
   );
 };
 

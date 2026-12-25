@@ -1,156 +1,194 @@
 import React from "react";
+import { Link } from "react-router";
 
 const Footer = () => {
   return (
-    <footer className="bg-black text-white pt-12 pb-6 px-6 md:px-12 w-full mt-16">
-      <div className="max-w-7xl mx-auto">
-        {/* Footer Main */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 pb-10">
-          {/* Brand */}
-          <div>
-            <h2 className="text-4xl font-['Playfair_Display'] tracking-wider">
-              ZIVYA<span className="text-[#C4B5FD]">.</span>
-            </h2>
+    <footer className="bg-[#242127] text-white pt-16 pb-6 px-6 md:px-12">
 
-            <p className="text-purple-200 mt-4 text-sm leading-7 max-w-xs">
-              Where Style Meets You. Discover fashion, beauty and everyday
-              essentials that make you uniquely you.
+      <div className="max-w-7xl mx-auto">
+
+        {/* TOP SECTION */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-12 pb-14">
+
+          {/* BRAND */}
+          <div>
+            <Link to="/" className="inline-block">
+              <h2 className="text-4xl font-['Playfair_Display'] tracking-[4px]">
+                ZIVYA<span className="text-[#BDA9D8]">.</span>
+              </h2>
+            </Link>
+
+            <p className="text-[#C4BEC9] mt-5 text-sm leading-7 max-w-xs">
+              Where Style Meets You. Discover fashion, beauty and
+              everyday essentials that make you uniquely you.
             </p>
 
-            <div className="flex gap-4 mt-5 text-xl">
-              <a href="#" className="hover:text-[#C4B5FD] transition">
-                Instagram
+            <div className="flex gap-5 mt-7">
+              <a
+                href="https://www.instagram.com/"
+                target="_blank"
+                rel="noreferrer"
+                className="text-xs tracking-widest text-[#D4C8E5] hover:text-white transition"
+              >
+                INSTAGRAM ↗
               </a>
-              <a href="#" className="hover:text-[#C4B5FD] transition">
-                Facebook
+
+              <a
+                href="https://www.facebook.com/"
+                target="_blank"
+                rel="noreferrer"
+                className="text-xs tracking-widest text-[#D4C8E5] hover:text-white transition"
+              >
+                FACEBOOK ↗
               </a>
             </div>
           </div>
 
-          {/* Quick Links */}
+          {/* QUICK LINKS */}
           <div>
-            <h3 className="text-lg font-semibold mb-5 font-['Playfair_Display']">
-              Quick Links
+            <h3 className="font-['Playfair_Display'] text-xl mb-6">
+              Explore
             </h3>
 
-            <ul className="space-y-3 text-sm text-purple-200">
+            <ul className="space-y-4 text-sm text-[#C4BEC9]">
               <li>
-                <a href="/" className="hover:text-white">
+                <Link to="/" className="hover:text-[#C7B5DF] transition">
                   Home
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="/shop" className="hover:text-white">
-                  Shop
-                </a>
+                <Link to="/products" className="hover:text-[#C7B5DF] transition">
+                  Shop Collection
+                </Link>
               </li>
               <li>
-                <a href="/about" className="hover:text-white">
+                <Link to="/about" className="hover:text-[#C7B5DF] transition">
                   About Us
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="/contact" className="hover:text-white">
+                <Link to="/contact" className="hover:text-[#C7B5DF] transition">
                   Contact
-                </a>
+                </Link>
               </li>
             </ul>
           </div>
 
-          {/* Categories */}
+          {/* CATEGORIES */}
           <div>
-            <h3 className="text-lg font-semibold mb-5 font-['Playfair_Display']">
-              Categories
+            <h3 className="font-['Playfair_Display'] text-xl mb-6">
+              Discover
             </h3>
 
-            <ul className="space-y-3 text-sm text-purple-200">
+            <ul className="space-y-4 text-sm text-[#C4BEC9]">
               <li>
-                <a href="/fashion" className="hover:text-white">
+                <Link to="/products" className="hover:text-[#C7B5DF] transition">
                   Fashion
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="/beauty" className="hover:text-white">
+                <Link to="/products" className="hover:text-[#C7B5DF] transition">
                   Beauty & Makeup
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="/accessories" className="hover:text-white">
+                <Link to="/products" className="hover:text-[#C7B5DF] transition">
                   Accessories
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="/electronics" className="hover:text-white">
+                <Link to="/products" className="hover:text-[#C7B5DF] transition">
                   Electronics
-                </a>
+                </Link>
               </li>
             </ul>
           </div>
 
-          {/* Customer Support */}
+          {/* CUSTOMER CARE */}
           <div>
-            <h3 className="text-lg font-semibold mb-5 font-['Playfair_Display']">
+            <h3 className="font-['Playfair_Display'] text-xl mb-6">
               Customer Care
             </h3>
 
-            <ul className="space-y-3 text-sm text-purple-200">
+            <ul className="space-y-4 text-sm text-[#C4BEC9]">
               <li>
-                <a href="/help" className="hover:text-white">
+                <Link to="/help" className="hover:text-[#C7B5DF] transition">
                   Help Center
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="/shipping" className="hover:text-white">
+                <Link to="/shipping" className="hover:text-[#C7B5DF] transition">
                   Shipping Policy
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="/returns" className="hover:text-white">
-                  Return & Refund
-                </a>
+                <Link to="/returns" className="hover:text-[#C7B5DF] transition">
+                  Returns & Refunds
+                </Link>
               </li>
               <li>
-                <a href="/privacy" className="hover:text-white">
+                <Link to="/privacy" className="hover:text-[#C7B5DF] transition">
                   Privacy Policy
-                </a>
+                </Link>
               </li>
             </ul>
           </div>
+
         </div>
 
-        {/* Newsletter */}
-        <div className="border-t border-purple-400/30 py-8 text-center">
-          <h3 className="text-xl font-['Playfair_Display']">
-            A Little Style in Your Inbox
-          </h3>
+        {/* NEWSLETTER */}
+        <div className="border-y border-white/15 py-10 text-center">
 
-          <p className="text-purple-200 text-sm mt-2">
-            Subscribe for updates, new arrivals and exclusive offers.
+          <p className="text-[10px] tracking-[4px] text-[#BDA9D8] mb-4">
+            STAY IN THE LOOP
           </p>
 
-          <div className="flex flex-col sm:flex-row gap-3 max-w-md mx-auto mt-5">
+          <h3 className="text-3xl md:text-4xl font-['Playfair_Display']">
+            A Little Style in Your Inbox.
+          </h3>
+
+          <p className="text-[#C4BEC9] text-sm mt-4">
+            Get updates on new arrivals, trends and exclusive offers.
+          </p>
+
+          <form
+            onSubmit={(e) => e.preventDefault()}
+            className="flex flex-col sm:flex-row gap-3 max-w-lg mx-auto mt-7"
+          >
             <input
               type="email"
               placeholder="Enter your email address"
-              className="flex-1 px-4 py-3 rounded-full bg-white text-gray-800 outline-none text-sm"
+              required
+              className="flex-1 px-5 py-3.5 bg-white text-[#242127] text-sm outline-none placeholder:text-gray-400"
             />
 
-            <button className="bg-[#A78BFA] hover:bg-[#8B5CF6] px-6 py-3 rounded-full text-white text-sm font-semibold transition">
-              Subscribe
+            <button
+              type="submit"
+              className="bg-[#C7B5DF] text-[#242127] px-8 py-3.5 text-xs tracking-widest font-semibold hover:bg-white transition"
+            >
+              SUBSCRIBE ↗
             </button>
-          </div>
+          </form>
+
         </div>
 
-        {/* Bottom */}
-        <div className="border-t border-purple-400/30 pt-5 flex flex-col sm:flex-row justify-between items-center gap-3">
-          <p className="text-xs text-purple-200">
+        {/* BOTTOM */}
+        <div className="pt-7 flex flex-col md:flex-row justify-between items-center gap-4">
+
+          <p className="text-xs text-[#AAA3B1] tracking-wide">
             © 2026 ZIVYA. All Rights Reserved.
           </p>
 
-          <p className="text-sm font-['Playfair_Display'] italic text-[#C4B5FD]">
+          <p className="font-['Playfair_Display'] italic text-[#C7B5DF] text-lg">
             Where Style Meets You.
           </p>
+
+          <p className="text-[10px] tracking-[3px] text-[#AAA3B1]">
+            MADE WITH STYLE.
+          </p>
+
         </div>
+
       </div>
     </footer>
   );
