@@ -24,16 +24,14 @@ function App() {
   }
 
   function removeItem(id) {
-  setCart((prevCart) => {
-    const updatedCart = prevCart.filter(
-      (item) => item.id !== id
-    );
+    setCart((prevCart) => {
+      const updatedCart = prevCart.filter((item) => item.id !== id);
 
-    localStorage.setItem("cart", JSON.stringify(updatedCart));
+      localStorage.setItem("cart", JSON.stringify(updatedCart));
 
-    return updatedCart;
-  });
-}
+      return updatedCart;
+    });
+  }
 
   return (
     <div>
@@ -48,7 +46,10 @@ function App() {
           path="/products/:id"
           element={<ProductDetails addTocart={addTocart} />}
         />
-        <Route path="/cart" element={<Cart cart={cart} removeItem={removeItem} />} />
+        <Route
+          path="/cart"
+          element={<Cart cart={cart} removeItem={removeItem} />}
+        />
       </Routes>
       <Footer />
     </div>
