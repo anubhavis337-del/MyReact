@@ -1,12 +1,13 @@
 import { useState } from 'react'
 import './App.css'
+import Parent from './pages/Parent'
 
 function App() {
   
 
   return (
     <div>
-      <p>Heloooo</p>
+      <Parent/>
     </div>
       
   )
