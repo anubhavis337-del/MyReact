@@ -1,3 +1,4 @@
+import React, { useCallback } from "react";
 import { useState } from "react";
 import Title from "./Title";
 import Button from "./Button";
@@ -6,16 +7,21 @@ const Parent = () => {
   const [age, setAge] = useState(20);
   const [salary, setSalary] = useState(25000);
 
-  function increment() {
+  const increment = useCallback(function () {
     setAge(age + 1);
-  }
+  },
+[age],
+);
 
-  function incrementSalary() {
-    setSalary(salary + 1);
-  }
+  const incrementSalary =useCallback(function(){
+    setSalary(salary+1)
+  },
+[salary],
+)
+  
   return (
     <div>
-     <Title/>
+      <Title />
       <div>
         <Count text={age} />
         <Button onclick={increment}>incrementAge</Button>
@@ -27,4 +33,4 @@ const Parent = () => {
     </div>
   );
 };
-export default Parent;
+export default React.memo(Parent);

@@ -1,3 +1,4 @@
+import React from "react"
 const Title = ()=>{
     console.log("title is rendering")
     return(
@@ -6,4 +7,4 @@ const Title = ()=>{
         </div>
     )
 }
-export default Title;
+export default React.memo(Title)

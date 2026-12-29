@@ -1,3 +1,4 @@
+import React from "react";
 const Count =({text})=>{
     console.log(`rendering,${text}`)
     return(
@@ -8,4 +9,4 @@ const Count =({text})=>{
 </div>
     )
 }
-export default Count;
+export default React.memo(Count);

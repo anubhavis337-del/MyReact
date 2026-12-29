@@ -1,3 +1,4 @@
+import React from "react"
 const Button =({children,onclick})=>{
     console.log("rendering button",children)
     return(
@@ -7,4 +8,4 @@ const Button =({children,onclick})=>{
               </div>
     )
 }
-export default Button;
+export default React.memo(Button)
